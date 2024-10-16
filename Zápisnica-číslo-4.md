@@ -1,6 +1,6 @@
 Poradové číslo stretnutia: 5.
 
-Dátum a čas: 12.10.2024 o 14:00.
+Dátum a čas: 14.10.2024 o 13:00.
 
 Účastníci: Veronika Bojda, Johanka Jakubove, Dominik Švrček.
 
