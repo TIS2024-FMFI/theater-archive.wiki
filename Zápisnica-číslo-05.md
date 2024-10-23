@@ -12,6 +12,7 @@ Follow up ohľadom splnenia úloh členov tímu.
 
 Členovia tímu dopísali katalóg požiadaviek, prechádzajú tutoriály na nové technológie a dohodli nové stretnutie s technikom a zadávateľmi.
 
+
 Pokračovanie ohľadom legislatívnych otázok pána Švrčka:
 
 14.10.2024 pán Švrček na online stretnutí povedal, že dohodne nové stretnutie všetkých účastníkov s cieľom vyriešiť legislatívne otázky. Toto stretnutie nebolo dohodnuté. Členovia tímu sa rozhodli kontaktovať priamo pani Karkalíkovú od ktorej zistili, že zadavatelia aj technik (pán Švrček) mali dovolenku a školenie.
