@@ -37,7 +37,7 @@ Zadávatelia komentovali katalóg požiadaviek, povedali nám svoje výhrady a p
 
 
 ## Podrobnejšie informácie o nasledujúcich stretnutiach ##
-Ďalšie stretnutie plánujeme: 29.10.2024 12:00 osobne v SND
+Ďalšie stretnutie plánujeme: 06.11.2024 12:00 osobne v SND
 ### Plán nasledujúceho stretnutia: ###
 
 Odprezentovať zadávateľom vizuálne návrhy
