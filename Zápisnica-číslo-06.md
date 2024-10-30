@@ -5,7 +5,7 @@ Dátum a čas: 24.10.2024 o 14:00.
 Účastníci: Samuel Dubný, Johanka Jakubove, Martin Vitan, Dominik Švrček, Ingrid Karkalíková.
 
 ## Plán stretnutia ##
-Review Katalógu Požiadaviek so zadávateľolm
+Review Katalógu Požiadaviek so zadávateľom
 
 ## Výsledky stretnutia ##
 Zadávatelia komentovali katalóg požiadaviek, povedali nám svoje výhrady a pridali dodatočné požiadavky. Na stretnutí sme sa dohodli na nasledujucom:
