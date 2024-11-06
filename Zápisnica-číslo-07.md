@@ -24,6 +24,8 @@ Na stretnutí prebehla rekapitulácia a záverečné úpravy kataklógu požiada
 * Operné štúdio SND [1.9.2019 - ]; 
 * Hosťujúce súbory
 
+Link na rozpracovaný návrh:
+https://docs.google.com/document/d/1a0AHJSNrcMThbcQyf70WIu5AQADac2KQtlHURQfSf5k/edit?tab=t.0
 
 
 ## Rozdelenie úloh na ďalší týždeň ##
