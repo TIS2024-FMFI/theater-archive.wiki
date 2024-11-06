@@ -1,4 +1,4 @@
-Poradové číslo stretnutia: 7.
+Poradové číslo stretnutia: 8.
 
 Dátum a čas: 6.11.2024 o 16:30.
 
