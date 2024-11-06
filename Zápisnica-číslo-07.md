@@ -8,7 +8,8 @@ Dátum a čas: 6.11.2024 o 16:30.
 Konzultácia a špecifikácia informácií ohľadom Návrhu IS
 
 ## Výsledky stretnutia ##
-Na stretnutí prebehla rekapitulácia a záverečné úpravy kataklógu požiadaviek. Na základe mailu od pani Králikovej sa do formulárov pridala možnosť vybrať súbor ako jeden z následovných: 
+Na stretnutí prebehla rekapitulácia a záverečné úpravy kataklógu požiadaviek. Taktiež sme vyriešili otázku zakomponovania hosťujúcich predstavení a súborov.
+Ďalej sme spoločne začali písať Špecifikáciu vonkajších interfejsov, ktorá momentálne čaká na schválenie od zvyšku účastníkov na projekte. Na základe mailu od pani Králikovej sa do formulárov pridala možnosť vybrať súbor ako jeden z následovných: 
 * Opera SND [1.3.1920 - ];
 * Balet SND [1.3.1920 - ];
 * Činohra SND [2.3.1920 - ];
@@ -22,8 +23,7 @@ Na stretnutí prebehla rekapitulácia a záverečné úpravy kataklógu požiada
 * Činohra - pomocný súbor SND [1951 - 1968];
 * Operné štúdio SND [1.9.2019 - ]; 
 * Hosťujúce súbory
-Tým sme vyriešili otázku zakomponovania hosťujúcich predstavení a súborov.
-Ďalej sme spoločne začali písať Špecifikáciu vonkajších interfejsov, ktorá momentálne čaká na schválenie od zvyšku účastníkov na projekte. 
+
 
 
 ## Rozdelenie úloh na ďalší týždeň ##
