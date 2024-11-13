@@ -16,7 +16,7 @@ Detailné prebratie vizuálneho návrhu webovej aplikácie.
 - zobrazenia objektov,
 - niekoľko variantov formulárov.
 
-Taktiež Johanka si pomocou tutoriálu rozbehla a otestovala potrebné technológie ako: PostgreSQL, Django pre backend a React pre frontend na svojich lokálnych počítačoch.
+Taktiež si pomocou tutoriálu rozbehli a otestovali potrebné technológie ako: PostgreSQL, Django pre backend a React pre frontend na svojich lokálnych počítačoch.
 
 Na zjednodušenie interakcie s PostgreSQL databázou potrebujeme Object-Relational Mapping. Django pomocou ORM umožňuje interagovať s databázou pomocou Python namiesto SQL dopytov. Po zvážení všetkých za a proti sme vybrali nie SQLAlchemy ale Django ORM:
 * je navrhnutý tak, aby bezproblémovo spolupracoval s Django,
