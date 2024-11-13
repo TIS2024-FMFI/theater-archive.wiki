@@ -26,7 +26,7 @@ Na zjednodušenie interakcie s PostgreSQL databázou potrebujeme Object-Relation
 
 
 ## Rozdelenie úloh na ďalší týždeň ##
-* Veronika a Samule pokračujú študovanie frontend technologii,
+* Veronika a Samuel pokračujú študovanie frontend technologii,
 * Johanka a Martin sa sústredia na backend technológie.
 
 
