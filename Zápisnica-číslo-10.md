@@ -10,7 +10,7 @@ Dátum a čas: 17.11.2024 13:15
 
 ## Výsledky stretnutia ##
 
-Tím upravil vizuálny návrh budúcej webovej aplikácie. Zmeny nastali predovšetkým v návrhovh Formulár pre predstavenia a Zobrazenie predstavenia. V týchto a ďalších formulároch bolo potrebné prerobiť dizajn, veľkosť písma a rozloženie jendotlivých polí, na žiadosť zadvatelľky. Odprezentované návrhy boli následne použité, ako vzor pre stránky týkajúce sa iných objektov.
+Tím upravil vizuálny návrh budúcej webovej aplikácie. Zmeny nastali predovšetkým v návrhoch Formulár pre predstavenia a Zobrazenie predstavenia. V týchto a ďalších formulároch bolo potrebné prerobiť dizajn, veľkosť písma a rozloženie jendotlivých polí, na žiadosť zadvatelľky. Odprezentované návrhy boli následne použité, ako vzor pre stránky týkajúce sa iných objektov.
 
 Ďalšou dôležitou časťou stretuntia, bola konzultácia Entitno relačného diagramu a návrhu databázy. Riešili sa napríklad následovné otázky:
 
