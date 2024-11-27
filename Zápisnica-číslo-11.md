@@ -26,10 +26,10 @@ Počas konzultovania dátového modelu sa zistilo, že treba urobiť následujú
 
 
 ## Rozdelenie úloh na ďalší týždeň ##
-* Samuel: testovacie scenáre
+* Samuel: testovacie scenáre (prvých 50 % z katalógu)
 * Martin: prvotná Django aplikácia, v nej potrebné moduly a prázdne page
-* Veronika: testovacie scenáre
-* Johanka: pripraví jednoduchý návrh navigácie
+* Veronika: testovacie scenáre (druhých 50 % z katalógu)
+* Johanka: naprogramuje jednoduchý návrh navigácie
 
 
 ### Plán nasledujúceho stretnutia: ###
