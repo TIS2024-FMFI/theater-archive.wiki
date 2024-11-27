@@ -14,6 +14,7 @@ Tím kompletne premyslel a prerobil dátový model. Zmeny nastali vo všetkých 
 * cudzie klúče majú predponu fk_,
 * tabluľky majú predponu t_,
 * číselníkové tabuľky začínajú predponou c_.
+
 Tím navrhol aj component diagram.
 
 Počas konzultovania dátového modelu sa zistilo, že treba urobiť následujúce zmeny vo vizuálnom návrhu:
