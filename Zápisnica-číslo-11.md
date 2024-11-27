@@ -24,6 +24,8 @@ Počas konzultovania dátového modelu sa zistilo, že treba urobiť následujú
 * V prípade, že zložka / zamestnanie / zaradenie v systéme nie je, administrátor ju pridá vyplnením input okna "iné", čím sa aktualizujú príslušné tabuľky v databáze;
 * Administrátor pridá nové miesto vyplnením input okna "iné";
 
+Odteraz tím vedie a pravidelne rozširuje používatelskú príručku.
+
 
 ## Rozdelenie úloh na ďalší týždeň ##
 * Samuel: testovacie scenáre (prvých 50 % z katalógu)
