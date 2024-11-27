@@ -32,3 +32,4 @@ Počas konzultovania dátového modelu sa zistilo, že treba urobiť následujú
 
 
 ### Plán nasledujúceho stretnutia: ###
+Príprava sa možnosť prihlasovania pre administrátorov. Vytvorí sa skušobné admin konto na testovanie. Vytvoria sa tlačítka a input na možnosť prihlásenia a pribudnú potrebné časti stránky pre administrátorov.
