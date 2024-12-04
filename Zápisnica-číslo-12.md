@@ -13,7 +13,7 @@ Rozšíriť plán implementácie a inicializovať projekt.
 Martin a Veronika oboznámili ostatných členov tímu s výsledkami stretnutia s cvičiacim.
 
 * tím prerobil sekvenčný diagram, component diagram,
-* tím rozšíril plán implementácie
+* tím rozšíril plán implementácie,
 * Martin vymenil mysgl na postgresql vo vetve "rozbehnutie_vývojového_prostredia" a vytvoril moduly,
 * všetci členovia týmu si inicializovali projekt na svojich lokálnych počítačoch.
 
