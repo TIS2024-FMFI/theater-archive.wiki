@@ -21,11 +21,11 @@ Martin a Veronika oboznámili ostatných členov tímu s výsledkami stretnutia 
 
 
 ## Rozdelenie úloh na ďalší týždeň ##
-* Samuel: 
-* Martin: 
-* Veronika: UI formulárov
-* Johanka: 
+* Samuel: tvorba prvých views
+* Martin: pokračuje s tvorbou modulou
+* Veronika: prvý formulár UI
+* Johanka: naprogramuje jednoduchý návrh navigácie
 
 
 ### Plán nasledujúceho stretnutia: ###
-xxx
+Konzultovať progres, každý odprezentuje tímu, čo implementoval a riešenie prípadných problémov. 
