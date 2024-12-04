@@ -23,7 +23,7 @@ Martin a Veronika oboznámili ostatných členov tímu s výsledkami stretnutia 
 ## Rozdelenie úloh na ďalší týždeň ##
 * Samuel: 
 * Martin: 
-* Veronika: 
+* Veronika: UI formulárov
 * Johanka: 
 
 
