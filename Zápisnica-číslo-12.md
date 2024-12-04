@@ -12,8 +12,9 @@ Rozšíriť plán implementácie a inicializovať projekt.
 
 Martin a Veronika oboznámili ostatných členov tímu s výsledkami stretnutia s cvičiacim.
 
-* tím prerobil sekvenčný diagram,
-* Martin vymenil mysgl na postgresql vo vetve "rozbehnutie_vývojového_prostredia",
+* tím prerobil sekvenčný diagram, component diagram,
+* tím rozšíril plán implementácie
+* Martin vymenil mysgl na postgresql vo vetve "rozbehnutie_vývojového_prostredia" a vytvoril moduly,
 * všetci členovia týmu si inicializovali projekt na svojich lokálnych počítačoch.
 
 **Je zavedená konvecia v dátovom modely problematická?** Nie. V predvolenom nastavení Django síce generuje názvy tabuliek na základe názvov aplikácií a modelov avšak názvy tabuliek sa môžu prispôsobiť. Na skutočných názvoch tabuliek v databáze nezáleží, pokiaľ sú správne definované mapovania ORM.
