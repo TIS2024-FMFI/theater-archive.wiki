@@ -27,5 +27,6 @@ Viacerí členovia tímu zachraňovali predmety pred koncom semestra. Preto sa n
 
 ### Plán nasledujúceho stretnutia: ###
 Ďalšie stretnutie: 21.12.2024 o 13:00 online
+
 Spoločne prejdeme urobené formuláre a začneme pracovať nad vyhľadávaním.
 
