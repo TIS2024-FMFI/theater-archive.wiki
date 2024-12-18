@@ -10,7 +10,7 @@ Konzultovať ukážkový formulár podľa ktorého sa budú robiť ďalšie form
 ## Výsledky stretnutia ##
 Prebrali sme ukážkový formulár pre predstavenia. Všetkým sa formulár páčil a teda ostatné formuláre sa budú robiť podľa neho.
 
-Formuláre ktoré treba vytvoriť na základe ukážkového formuláru:
+Formuláre ktoré treba vytvoriť a dokončiť na základe ukážkového formuláru:
 * Formulár pre divadelné hry (Činohra, Opera, Balet)
 * Formulár pre koncerty a podujatia
 * Formulár pre umelcov a spolupracovníkov
