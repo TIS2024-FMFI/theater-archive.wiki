@@ -1,5 +1,7 @@
 Poradové číslo stretnutia: 15.
+
 Dátum a čas: 18.12.2024 17:00
+
 Účastníci: Veronika Bojda, Samuel Dubný, Johanka Jakubove, Martin Vitan.
 
 ## Plán stretnutia ##
